@@ -1,0 +1,10 @@
+vendor/
+node_modules/
+.git/
+.gitignore
+.env
+.env.*
+*.log
+documents/
+.idea/
+.vscode/
